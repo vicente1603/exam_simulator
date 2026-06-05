@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "763062605740",
+    "project_id": "exam-simulator-6ef05",
+    "storage_bucket": "exam-simulator-6ef05.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:763062605740:android:f96237f61d325be4aecc09",
+        "android_client_info": {
+          "package_name": "com.example.exam_simulator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXs5Wc4mkzEw1RhBgv8aGKqCJipbzBkp4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
