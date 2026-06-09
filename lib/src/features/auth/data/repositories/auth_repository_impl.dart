@@ -1,6 +1,6 @@
 import 'package:exam_simulator/src/core/result/exception_mapper.dart';
 import 'package:exam_simulator/src/core/result/result.dart';
-import 'package:exam_simulator/src/features/auth/data/datasources/auth_datasource.dart';
+import 'package:exam_simulator/src/features/auth/data/services/auth_service.dart';
 import 'package:exam_simulator/src/features/auth/data/models/login_model.dart';
 import 'package:exam_simulator/src/features/auth/data/models/register_model.dart'
     show RegisterModel;
@@ -12,7 +12,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 class AuthRepositoryImpl implements AuthRepository {
   AuthRepositoryImpl(this._service);
 
-  final AuthDatasource _service;
+  final AuthService _service;
 
   @override
   User? get currentUser => _service.currentUser;

@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 
-class AuthDatasource {
-  AuthDatasource(this._firebaseAuth);
+class AuthService {
+  AuthService(this._firebaseAuth);
 
   final FirebaseAuth _firebaseAuth;
 
